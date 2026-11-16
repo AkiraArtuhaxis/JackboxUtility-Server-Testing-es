@@ -86,7 +86,7 @@
                     "id":"jpp1_es",
                     "name":"Traducción al Español Latino",
                     "small_description":"Este Pack posee 4 de 5 juegos traducidos.\nYou Don't Know Jack 2015 no está traducido.\nDrawful cuenta con doblaje latino.",
-                    "description":"qwer",
+                    "description":"",
                     "patch_path":"https://github.com/AkiraArtuhaxis/The-Jackbox-Party-Pack-1-Spanish/releases/latest/download/JPP1-ES.zip",
                     "configuration": {
 						"version_origin":"repo_file",
@@ -100,7 +100,7 @@
                             "id":"drawful_patch",
                             "linked_game":"drawful",
                             "name":"Drawful",
-                            "description":"asdf",
+                            "description":"",
                             "authors":"Traducción\n* Artuhaxis\n* Akira896\nDoblaje\n* Mila Tapia (anfitriona)\n* Akira896 (transcripción del guion; recorte y ecualización de audios, voz adicional y supervisión del doblaje)",
                             "small_description":"¡Juego traducido y doblado al español!",
                             "patch_type":{
